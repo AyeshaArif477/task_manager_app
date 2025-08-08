@@ -1,0 +1,2 @@
+C:/Users/Ayesha/Downloads/task1-master/android/app/.cxx/Debug/41pb5c1s/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/Ayesha/Downloads/task1-master/android/app/.cxx/Debug/41pb5c1s/x86_64/CMakeFiles/rebuild_cache.dir
